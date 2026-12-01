@@ -1,83 +1,119 @@
 <div align="center">
 
+<img src="./mugen-art-lab-mascot.webp" width="280" alt="Mugen Art Lab mascot">
+
 # Mugen Art Lab
 
-### Small tools for real creative workflows.
+### Small tools. Big curiosity. Endless possibilities.
 
-Independent software projects for streamers, creators, and everyday media tasks.
+Independent software, creative experiments, and practical engineering.
+
+[🌐 Website](https://mugenartlab.com/) · [✈️ Telegram](https://t.me/MugenArtLab) · [💬 Discord](https://discord.gg/a4KEU3tTm8) · [🐙 GitHub](https://github.com/Mugen-Art-Lab)
 
 </div>
 
 ---
 
-## About
+## Welcome to the Lab!
 
-**Mugen Art Lab** is an independent personal project focused on creating practical tools for streaming, audio, media processing, and creative workflows.
+**Mugen Art Lab** is an independent creative technology workshop focused on building practical software and exploring unusual ideas.
 
-These tools began as solutions to real problems in my own setup and are shared publicly in the hope that they may help others too.
+Our projects grow out of real-world problems, personal experiments, and the occasional question: *“What if we tried this?”*
 
-## Projects
+We work across streaming, audio, gaming, hardware, media processing, and creative workflows. We like tools that solve real problems, respect the user's setup, and don't add unnecessary complexity.
 
-### [Mugen Gamepad Overlay](https://github.com/Mugen-Art-Lab/Mugen-Gamepad-Overlay)
+## Public Projects
+
+A selection of tools developed and released by Mugen Art Lab.
+
+### 🎮 [Mugen Gamepad Overlay](https://github.com/Mugen-Art-Lab/Mugen-Gamepad-Overlay)
 
 A native local gamepad overlay source for OBS Studio on Windows.
 
-Renders controller input directly inside OBS Studio without a browser source, website, WebSocket server, or network input relay. Supports a built-in universal skin, Input Overlay 5.x presets, and local GamepadViewer skins.
+- Renders controller input directly inside OBS.
+- No browser source, website, WebSocket server, or network relay.
+- Includes a built-in universal skin and supports local third-party layouts.
 
-**Public release available:**
+[Latest release](https://github.com/Mugen-Art-Lab/Mugen-Gamepad-Overlay/releases/latest) · [Source code and documentation](https://github.com/Mugen-Art-Lab/Mugen-Gamepad-Overlay)
 
-[Download the latest version](https://github.com/Mugen-Art-Lab/Mugen-Gamepad-Overlay/releases/latest) · [View documentation and source code](https://github.com/Mugen-Art-Lab/Mugen-Gamepad-Overlay)
+### ❤️ [Mugen Heartbeat](https://github.com/Mugen-Art-Lab/Mugen-Heartbeat)
 
-### [Mugen Heartbeat](https://github.com/Mugen-Art-Lab/Mugen-Heartbeat)
+Bring your heartbeat into OBS Studio using Bluetooth Low Energy.
 
-A native local heart-rate source for OBS Studio on Windows over Bluetooth Low Energy.
-
-Connects directly to compatible BLE heart-rate devices and brings live BPM into OBS without an account, cloud service, browser source, or subscription. Includes plain text mode, built-in skins, configurable heart-rate reactions, and automatic reconnect.
+- Connects directly to compatible heart-rate devices.
+- Includes customizable overlays, skins, and BPM reactions.
+- Works locally, without an account, cloud service, or subscription.
 
 **No account. No cloud. No subscription. Just your heartbeat.**
 
-Public release available:
+[Latest release](https://github.com/Mugen-Art-Lab/Mugen-Heartbeat/releases/latest) · [Source code and documentation](https://github.com/Mugen-Art-Lab/Mugen-Heartbeat)
 
-[Download the latest version](https://github.com/Mugen-Art-Lab/Mugen-Heartbeat/releases/latest) · [View documentation and source code](https://github.com/Mugen-Art-Lab/Mugen-Heartbeat)
+### 🎚️ [Mugen Deej](https://github.com/Mugen-Art-Lab/Mugen-Deej)
 
-### [Mugen Deej](https://github.com/Mugen-Art-Lab/Mugen-Deej)
+A bilingual Windows client for deej-compatible USB audio controllers.
 
-A portable bilingual Windows client for deej-compatible USB audio controllers.
+- Physical controls for Windows audio, applications, and input devices.
+- Automatic device discovery and reconnection.
+- Configurable actions for controllers with extended buttons.
+- English and Russian interfaces.
 
-**Public release available:**  
-[Download the latest version](https://github.com/Mugen-Art-Lab/Mugen-Deej/releases/latest) · [View documentation and source code](https://github.com/Mugen-Art-Lab/Mugen-Deej)
+[Latest release](https://github.com/Mugen-Art-Lab/Mugen-Deej/releases/latest) · [Source code and documentation](https://github.com/Mugen-Art-Lab/Mugen-Deej)
 
-## Support
+## Open Source Contributions
 
-Mugen Art Lab tools are distributed free of charge.
+We also enjoy contributing to projects created by other developers.
 
-If a tool saves you time or makes your workflow easier, you can support further development:
+- **[qUnleashed — Wrist Remote](https://github.com/DarkFlippers/qUnleashed/pull/82)**  
+  Added Android MediaSession integration, allowing wearable media buttons to control Flipper Zero remotely. Merged upstream.
+
+- **[Wuthering Waves Optimizer — Weapon Reference Validation](https://github.com/ryanbenson/wuthering-waves-optimizer/pull/753)**  
+  Standalone weapon-stat reference validation helpers for the shared scanner-core package. Submitted for maintainer review.
+
+We appreciate the open-source community and the opportunity to make useful contributions.
+
+## Research & Development
+
+Public releases are only one part of Mugen Art Lab.
+
+We continuously experiment with software, hardware, automation, media workflows, and creative tools. Some experiments become public projects; others need more time, testing, and polish.
+
+Not every idea is ready to be announced. We prefer to share new projects when they are ready to be shown rather than reveal unfinished work too early.
+
+**Curiosity drives the experiments. Engineering makes them work.**
+
+## Join the Community
+
+Follow the lab, share ideas, discuss projects, or just stop by.
+
+- **[🌐 Mugen Art Lab Website](https://mugenartlab.com/)** — Project information and releases.
+- **[✈️ Mugen Kara no Noto](https://t.me/MugenArtLab)** — News, streams, creative experiments, development notes, and little discoveries from everyday life at the lab.
+- **[💬 Discord Community](https://discord.gg/a4KEU3tTm8)** — Development discussions, feedback, experiments, and casual conversations.
+
+Russian is our main community language, but English is welcome too!
+
+For technical issues and feature requests, please use GitHub Issues in the corresponding project repository.
+
+## Support the Lab
+
+All Mugen Art Lab tools are distributed free of charge.
+
+If something we make saves you time or makes your workflow a little better, you can support further development:
 
 - [DonationAlerts — one-time support](https://www.donationalerts.com/r/soichi)
 - [Boosty — recurring support](https://boosty.to/mrsoichi)
 
+Every bit of support helps us spend more time experimenting, developing, and polishing our projects.
+
 Payment availability may vary by country and card issuer.
-
-## Community
-
-Mugen Art Lab also has a small Discord community for project updates,
-development discussion, experiments, and casual conversation.
-
-The main language is Russian, but English is welcome.
-
-Discord is a casual community space. Bug reports and feature requests
-should still be submitted through GitHub Issues.
-
-[Join the Mugen Art Lab Discord](https://discord.gg/a4KEU3tTm8)
-
-## Contact
-
-Bug reports and feature suggestions will be accepted through GitHub Issues in the corresponding project repositories.
 
 ---
 
 <div align="center">
 
-Created by [MrSoichi](https://github.com/MrSoichi)
+**Made with curiosity by Mugen Art Lab**
+
+[Website](https://mugenartlab.com/) · [Telegram](https://t.me/MugenArtLab) · [Discord](https://discord.gg/a4KEU3tTm8)
+
+*Keep experimenting. Keep creating. ♾️*
 
 </div>
