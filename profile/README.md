@@ -85,7 +85,7 @@ Not every idea is ready to be announced. We prefer to share new projects when th
 
 Follow the lab, share ideas, discuss projects, or just stop by.
 
-- **[🌐 Mugen Art Lab Website](https://mugenartlab.com/)** — Project information and releases.
+- **[🌐 Mugen Art Lab Website](https://mugenartlab.com/)** — Our home on the web: explore our projects, leave feedback, sign the guestbook, and find us across the internet.
 - **[✈️ Mugen Kara no Noto](https://t.me/MugenArtLab)** — News, streams, creative experiments, development notes, and little discoveries from everyday life at the lab.
 - **[💬 Discord Community](https://discord.gg/a4KEU3tTm8)** — Development discussions, feedback, experiments, and casual conversations.
 
