@@ -4,9 +4,9 @@
 
 # Mugen Art Lab
 
-### Small tools. Big curiosity. Endless possibilities.
+### An independent creative technology lab.
 
-Independent software, creative experiments, and practical engineering.
+Exploring ideas, building software, experimenting with technology, and turning curiosity into something real.
 
 [🌐 Website](https://mugenartlab.com/) · [✈️ Telegram](https://t.me/MugenArtLab) · [💬 Discord](https://discord.gg/a4KEU3tTm8) · [🐙 GitHub](https://github.com/Mugen-Art-Lab)
 
@@ -16,7 +16,7 @@ Independent software, creative experiments, and practical engineering.
 
 ## Welcome to the Lab!
 
-**Mugen Art Lab** is an independent creative technology workshop focused on building practical software and exploring unusual ideas.
+**Mugen Art Lab** is an independent creative technology workshop where software engineering, experimentation, and creativity come together. We build practical tools, explore new technologies, solve everyday problems, and occasionally venture into ideas that don't fit into any particular category.
 
 Our projects grow out of real-world problems, personal experiments, and the occasional question: *“What if we tried this?”*
 
