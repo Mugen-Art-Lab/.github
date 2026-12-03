@@ -67,7 +67,7 @@ We also enjoy contributing to projects created by other developers.
   Added Android MediaSession integration, allowing wearable media buttons to control Flipper Zero remotely. Merged upstream.
 
 - **[Wuthering Waves Optimizer — Weapon Reference Validation](https://github.com/ryanbenson/wuthering-waves-optimizer/pull/753)**  
-  Standalone weapon-stat reference validation helpers for the shared scanner-core package. Submitted for maintainer review.
+  Standalone weapon-stat reference validation helpers for the shared scanner-core package. Merged upstream on December 3, 2026.
 
 We appreciate the open-source community and the opportunity to make useful contributions.
 
